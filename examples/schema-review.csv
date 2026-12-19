@@ -1,0 +1,6 @@
+﻿Key,Source,Review,Change,Previous,Current,Next step,Owner
+https://example.org/about,https://example.org/about,No change,Same tracked fields,Organization,Organization,No new finding. Existing warnings may remain.,
+https://example.org/cup,https://example.org/cup,Check,Lost Product,Product,No types,Compare source HTML and the intended change with the release owner.,
+https://example.org/help,https://example.org/help,Check,Parse error (current),Organization,No types,Inspect malformed JSON-LD. Repeat after correction.,
+https://example.org/journal,https://example.org/journal,Check,Lost og:image / New check: missing open graph tag: og:image,Article,Article,Compare source HTML and the intended change with the release owner.,
+https://example.org/shipping,https://example.org/shipping,Retry,Failed read (current),,,Retry the failed or incomplete URL in a new export before drawing conclusions.,

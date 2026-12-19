@@ -1,0 +1,218 @@
+[
+  {
+    "input": "https://example.org/cup",
+    "url": "https://example.org/cup",
+    "final_url": "https://example.org/cup",
+    "domain": "example.org",
+    "status_code": 200,
+    "json_ld_block_count": 1,
+    "schema_node_count": 1,
+    "schema_types": [
+      "Product"
+    ],
+    "schema_nodes": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Sample cup",
+        "image": "https://example.org/cup.png",
+        "offers": {
+          "@type": "Offer",
+          "price": "12.00",
+          "priceCurrency": "USD"
+        }
+      }
+    ],
+    "parse_errors": [],
+    "title": "Sample shop",
+    "meta_description": null,
+    "canonical": "https://example.org/cup",
+    "open_graph": {
+      "title": "Sample shop",
+      "type": "website",
+      "url": "https://example.org/cup",
+      "image": "https://example.org/poster.png"
+    },
+    "twitter": {
+      "card": "summary"
+    },
+    "microdata_items": [],
+    "formats_found": [
+      "json-ld",
+      "open-graph",
+      "twitter"
+    ],
+    "checks": [],
+    "check_count": 0,
+    "error": null
+  },
+  {
+    "input": "https://example.org/journal",
+    "url": "https://example.org/journal",
+    "final_url": "https://example.org/journal",
+    "domain": "example.org",
+    "status_code": 200,
+    "json_ld_block_count": 1,
+    "schema_node_count": 1,
+    "schema_types": [
+      "Article"
+    ],
+    "schema_nodes": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "Our sample",
+        "author": {
+          "@type": "Organization",
+          "name": "Example"
+        },
+        "datePublished": "2026-01-02"
+      }
+    ],
+    "parse_errors": [],
+    "title": "Sample shop",
+    "meta_description": null,
+    "canonical": "https://example.org/journal",
+    "open_graph": {
+      "title": "Sample shop",
+      "type": "website",
+      "url": "https://example.org/journal",
+      "image": "https://example.org/poster.png"
+    },
+    "twitter": {
+      "card": "summary"
+    },
+    "microdata_items": [],
+    "formats_found": [
+      "json-ld",
+      "open-graph",
+      "twitter"
+    ],
+    "checks": [],
+    "check_count": 0,
+    "error": null
+  },
+  {
+    "input": "https://example.org/about",
+    "url": "https://example.org/about",
+    "final_url": "https://example.org/about",
+    "domain": "example.org",
+    "status_code": 200,
+    "json_ld_block_count": 1,
+    "schema_node_count": 1,
+    "schema_types": [
+      "Organization"
+    ],
+    "schema_nodes": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Sample shop"
+      }
+    ],
+    "parse_errors": [],
+    "title": "Sample shop",
+    "meta_description": null,
+    "canonical": "https://example.org/about",
+    "open_graph": {
+      "title": "Sample shop",
+      "type": "website",
+      "url": "https://example.org/about",
+      "image": "https://example.org/poster.png"
+    },
+    "twitter": {
+      "card": "summary"
+    },
+    "microdata_items": [],
+    "formats_found": [
+      "json-ld",
+      "open-graph",
+      "twitter"
+    ],
+    "checks": [],
+    "check_count": 0,
+    "error": null
+  },
+  {
+    "input": "https://example.org/help",
+    "url": "https://example.org/help",
+    "final_url": "https://example.org/help",
+    "domain": "example.org",
+    "status_code": 200,
+    "json_ld_block_count": 1,
+    "schema_node_count": 1,
+    "schema_types": [
+      "Organization"
+    ],
+    "schema_nodes": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Sample shop"
+      }
+    ],
+    "parse_errors": [],
+    "title": "Sample shop",
+    "meta_description": null,
+    "canonical": "https://example.org/help",
+    "open_graph": {
+      "title": "Sample shop",
+      "type": "website",
+      "url": "https://example.org/help",
+      "image": "https://example.org/poster.png"
+    },
+    "twitter": {
+      "card": "summary"
+    },
+    "microdata_items": [],
+    "formats_found": [
+      "json-ld",
+      "open-graph",
+      "twitter"
+    ],
+    "checks": [],
+    "check_count": 0,
+    "error": null
+  },
+  {
+    "input": "https://example.org/shipping",
+    "url": "https://example.org/shipping",
+    "final_url": "https://example.org/shipping",
+    "domain": "example.org",
+    "status_code": 200,
+    "json_ld_block_count": 1,
+    "schema_node_count": 1,
+    "schema_types": [
+      "Organization"
+    ],
+    "schema_nodes": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Sample shop"
+      }
+    ],
+    "parse_errors": [],
+    "title": "Sample shop",
+    "meta_description": null,
+    "canonical": "https://example.org/shipping",
+    "open_graph": {
+      "title": "Sample shop",
+      "type": "website",
+      "url": "https://example.org/shipping",
+      "image": "https://example.org/poster.png"
+    },
+    "twitter": {
+      "card": "summary"
+    },
+    "microdata_items": [],
+    "formats_found": [
+      "json-ld",
+      "open-graph",
+      "twitter"
+    ],
+    "checks": [],
+    "check_count": 0,
+    "error": null
+  }
+]

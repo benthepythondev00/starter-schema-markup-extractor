@@ -1,0 +1,53 @@
+# Schema Markup Extractor Export Diff CLI
+
+> Zero-dependency Python 3.9+ CLI that compares two saved JSON exports from the Schema Markup Extractor Apify Actor offline. Reports lost Product structured data, changed Open Graph and Twitter link preview fields, validation check changes, canonical changes, JSON-LD parse errors, failed or partial reads, missing record fields, duplicate URLs and missing pages.
+
+## Product
+
+- Canonical Actor page: https://apify.com/benthepythondev/schema-markup-extractor
+- Apify username: benthepythondev
+- Actor slug: schema-markup-extractor
+
+## Repository
+
+- URL: https://github.com/benthepythondev00/starter-schema-markup-extractor
+- License: MIT
+- Runtime: Python 3.9 or newer, standard library only
+- Network use by the CLI: none
+
+## Quick commands
+
+```bash
+python3 python/schema_markup_compare.py examples/schema-before.json examples/schema-after.json review.csv
+python3 -m unittest discover -s tests -v
+```
+
+Use a fresh output filename for each run. The CLI refuses to overwrite an existing CSV and writes a spreadsheet-safe review file with columns `Key`, `Source`, `Review`, `Change`, `Previous`, `Current`, `Next step` and `Owner`.
+
+## Review values
+
+- `Check`: conclusive change, parse error, different destination or coverage difference.
+- `Retry`: failed read or partial read.
+- `Unknown`: missing or malformed comparison fields.
+- `No change`: tracked fields match.
+
+## Input and matching rules
+
+- Each export is a non-empty JSON array of page records with a valid public `url` and no query string, fragment or credentials.
+- The `url` field is the matching key. Duplicate `url` values reject the export.
+- Missing keys in a record are `Unknown`. Missing keys inside `open_graph` or `twitter` are missing tags.
+- Missing pages are coverage differences, not deletions.
+
+## Files
+
+- `python/schema_markup_compare.py`: CLI implementation
+- `examples/schema-before.json`, `examples/schema-after.json`, `examples/schema-review.csv`: synthetic example exports and expected output
+- `schema/export-fields.md`: field reference and missing-key rules
+- `schema/review-fields.md`: review CSV columns and statuses
+- `docs/starter-research.md`: scope, verification and data handling
+- `tests/test_schema_markup_compare.py`: offline tests
+- `README.md`: quick start, outcomes and FAQ
+
+## Attribution
+
+Independent MIT-licensed starter for the Schema Markup Extractor Apify Actor. Not affiliated with Apify or Google.

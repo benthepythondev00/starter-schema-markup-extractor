@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run offline starter tests
+        run: python3 -m unittest discover -s tests -p "test_*.py" -v
+      - name: Run the README CLI example
+        run: python3 python/schema_markup_compare.py examples/schema-before.json examples/schema-after.json review.csv
+      - name: Compare generated review with bundled sample
+        run: cmp review.csv examples/schema-review.csv
